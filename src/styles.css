@@ -1,13 +1,9 @@
-h1,h2,h3,p,ul,li,body,footer{
+h1,h2,h3,p,ul,li,body,footer,header{
     margin: 0;
     padding: 0;
 }
 li{
     list-style: none;
-}
-header{
-    padding: 2em;
-    background-color: #F6F6F6;
 }
 img.logo{
     width: 20vh;
@@ -34,7 +30,7 @@ section.about,
 section.specials,
 section.visit{
     background-color:#CFFFE2 ;
-    padding: 4em clamp(2em,15vw,10em);
+    padding: 4em clamp(2em,8em,15vw);
     display: flex;
     justify-content: space-between;
 }
@@ -56,4 +52,26 @@ h2{
 footer{
     padding: 1em;
     text-align: center;
+    background-color: black;
+    color: #CFFFE2;
+}
+header{
+    background-color:black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1em;
+}
+nav>button{
+    border: 3px #A2D5C6 solid;
+    border-radius: 1em;
+    padding: 1em 2em;
+    font-size: 1em;
+    background-color: #CFFFE2;
+}
+nav>button:hover{
+    background-color: #A2D5C6;
+}
+nav>button:active{
+    transform: scale(1.02);
 }
