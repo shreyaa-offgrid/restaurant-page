@@ -5,6 +5,10 @@ h1,h2,h3,p,ul,li,body,footer,header{
 li{
     list-style: none;
 }
+div#content{
+    padding: 1em;
+    background-color: #A2D5C6;
+}
 img.logo{
     width: 20vh;
 }
@@ -54,6 +58,7 @@ footer{
     text-align: center;
     background-color: black;
     color: #CFFFE2;
+    margin-top: auto;
 }
 header{
     background-color:black;
