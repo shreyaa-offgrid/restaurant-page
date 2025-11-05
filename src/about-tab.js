@@ -1,9 +1,8 @@
 import "./about-style.css";
 
 export function aboutpageLoad() {
-
     const contentDiv = document.querySelector("#content");
-    contentDiv.textContent = ""; // clear previous tab content
+    contentDiv.textContent = ""; 
     contentDiv.classList.add("aboutContent");
 
     const h1 = document.createElement("h1");
